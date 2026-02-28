@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Title>WalletPlatform.IdentityService.Application.AppServices</Title>
+    <Description>Сервисы приложения микросервиса IdentityService.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Clients\Keycloak\WalletPlatform.Clients.Keycloak.csproj" />
+    <ProjectReference Include="..\..\Contracts\WalletPlatform.IdentityService.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\Shared\Contracts\WalletPlatform.Shared.Contracts.csproj" />
+    <ProjectReference Include="..\..\Domain\WalletPlatform.IdentityService.Domain.csproj" />
+  </ItemGroup>
+</Project>

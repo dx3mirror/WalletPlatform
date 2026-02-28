@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <Title>WalletPlatform.IdentityService.Host</Title>
+    <Description>Точка входа микросервиса IdentityService.</Description>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Contracts\WalletPlatform.IdentityService.Contracts.csproj" />
+    <ProjectReference Include="..\Infrastructures\WalletPlatform.IdentityService.Infrastructures.csproj" />
+    <ProjectReference Include="..\..\Clients\Keycloak\WalletPlatform.Clients.Keycloak.csproj" />
+    <ProjectReference Include="..\..\Shared\Contracts\WalletPlatform.Shared.Contracts.csproj" />
+    <ProjectReference Include="..\..\Shared\Handlers\WalletPlatform.Shared.Handlers.csproj" />
+    <ProjectReference Include="..\..\Shared\Hosts\Api\WalletPlatform.Shared.Runtime.Api.csproj" />
+    <ProjectReference Include="..\..\Shared\Hosts\Common\WalletPlatform.Shared.Runtime.csproj" />
+    <ProjectReference Include="..\Application\Handlers\WalletPlatform.IdentityService.Application.Handlers.csproj" />
+    <ProjectReference Include="..\Application\AppServices\WalletPlatform.IdentityService.Application.AppServices.csproj" />
+  </ItemGroup>
+</Project>

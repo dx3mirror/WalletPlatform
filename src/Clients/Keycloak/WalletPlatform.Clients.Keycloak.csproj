@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <None Remove="Generated\README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Generated: NSwag-клиент Keycloak Admin API; компилируется и используется в проекте (не исключаем из Compile) -->
+    <None Include="Generated\fix.bat" Link="Generated\fix.bat" />
+    <None Include="Generated\keycloak.nswag" Link="Generated\keycloak.nswag" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Title>WalletPlatform.Clients.Keycloak</Title>
+    <Description>Клиент Keycloak: авторизация и валидация токена.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="IdentityModel" />
+    <PackageReference Include="IdentityModel.AspNetCore" />
+    <PackageReference Include="Microsoft.Extensions.Http" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\Contracts\WalletPlatform.Shared.Contracts.csproj" />
+  </ItemGroup>
+</Project>

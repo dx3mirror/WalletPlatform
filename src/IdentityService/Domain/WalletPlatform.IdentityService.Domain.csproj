@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Title>WalletPlatform.IdentityService.Domain</Title>
+    <Description>Доменный слой микросервиса IdentityService.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="ValueObjects\" />
+    <Folder Include="Exceptions\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\Contracts\WalletPlatform.Shared.Contracts.csproj" />
+    <ProjectReference Include="..\..\Shared\Domain\WalletPlatform.Shared.Domain.csproj" />
+  </ItemGroup>
+</Project>

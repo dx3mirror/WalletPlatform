@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Title>WalletPlatform.IdentityService.Contracts</Title>
+    <Description>Контракты API микросервиса IdentityService (Request/Response DTO, IntegrationEvent).</Description>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\Contracts\WalletPlatform.Shared.Contracts.csproj" />
+  </ItemGroup>
+</Project>
